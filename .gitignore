@@ -1,0 +1,246 @@
+# ============================================
+# Corporate AI Assistant - .gitignore
+
+# ============================================
+
+# ============================================
+# SENSITIVE DATA - NEVER COMMIT
+# ============================================
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+*.env
+.env.backup
+
+# API Keys and Credentials
+*api_key*
+*secret*
+credentials.json
+secrets/
+
+# Environment files
+backend/src/.env
+
+# Uploaded PDFs
+data/uploads/*.pdf
+
+# Vector DB binaries
+data/chroma_db/
+
+# Environment
+backend/src/.env
+
+# Uploaded PDFs
+data/uploads/*.pdf
+
+# Vector DB binaries
+data/chroma_db/
+
+# ============================================
+# PYTHON BACKEND
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+.virtualenv
+
+# Python distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================
+# REACT FRONTEND
+# ============================================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs - Vite
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+*.local
+
+# Testing
+coverage/
+.nyc_output/
+
+# ============================================
+# DATA DIRECTORIES - UPLOADS & DATABASES
+# ============================================
+# Uploaded documents (user data - should NOT be in git)
+data/uploads/**
+data/uploads/*.pdf
+data/uploads/*.txt
+data/uploads/*.docx
+
+# Vector database storage (regenerable from uploads)
+data/chroma_db/**
+data/chromadb/
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep directory structure but ignore contents
+!data/uploads/.gitkeep
+!data/chroma_db/.gitkeep
+
+# MongoDB data (handled by Docker)
+mongodb_data/
+mongo_data/
+
+# ============================================
+# IDE / EDITOR FILES
+# ============================================
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.iws
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/dictionaries
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# ============================================
+# OPERATING SYSTEM FILES
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# DOCKER & CONTAINERS
+# ============================================
+# Docker volumes (if storing locally)
+docker-compose.override.yml
+.dockerignore
+
+# ============================================
+# TEMPORARY FILES
+# ============================================
+# General temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+\#*#
+
+# Lock files (keep package-lock.json but ignore others)
+# Note: Keep package-lock.json and requirements.txt for reproducibility
+# .lock files for other tools can be ignored if not using them
+pnpm-lock.yaml
+yarn.lock
+
+# ============================================
+# DOCUMENTATION / NOTES (Personal)
+# ============================================
+# Keep README.md and official docs, ignore personal notes
+TODO.md
+NOTES.md
+notes/
+.notes/
+scratch/
+
+# ============================================
+# MISC
+# ============================================
+# Backup files
+*.bak
+*.backup
+*_backup
+*_old
+
+# Compressed files (unless intentionally versioned)
+*.zip
+*.tar.gz
+*.rar
+
+# Testing artifacts
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/

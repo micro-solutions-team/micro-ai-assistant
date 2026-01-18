@@ -1,0 +1,69 @@
+/* index.css - Tailwind v4 + Vite compatible */
+
+/* 1️⃣ Import Tailwind base */
+@import "tailwindcss";
+
+/* 2️⃣ Theme variables */
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --color-primary: oklch(0.6 0.2 270);
+  --color-secondary: oklch(0.7 0.15 330);
+
+  --breakpoint-3xl: 1920px;
+}
+
+/* 3️⃣ Base styles */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* 4️⃣ Utilities */
+@layer utilities {
+  /* Logo animation */
+  .logo-spin {
+    animation: spin infinite 20s linear;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Global scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-white/5 rounded-lg;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-purple-500/50 rounded-lg hover:bg-purple-500/70;
+  }
+
+  /* Scoped custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full hover:bg-slate-300;
+  }
+}

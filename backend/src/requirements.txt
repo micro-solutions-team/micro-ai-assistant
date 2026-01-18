@@ -1,0 +1,29 @@
+# --- FastAPI stack ---
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# --- LangChain ecosystem (aligned versions) ---
+langchain>=0.1.20
+langchain-core>=0.1.52
+langchain-community>=0.0.38
+langchain-text-splitters>=0.0.1
+langchain-groq>=0.0.1
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.0.1
+
+# --- Vector DB & embeddings ---
+chromadb>=0.4.22
+sentence-transformers==2.3.1
+
+# --- Database ---
+pymongo==4.6.1
+
+# --- PDF processing ---
+pypdf==3.17.4
+
+# --- Utilities ---
+pydantic==2.5.3
+numpy==1.26.3
+requests==2.31.0
