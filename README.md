@@ -53,6 +53,14 @@ The Corporate AI Assistant is a production-ready document intelligence platform 
 - File upload with progress tracking
 - Source citation display
 
+## Frontend Screenshots
+
+### Dashboard
+![Dashboard](showcase/frontend-1.png)
+
+### Upload Page
+![Upload Page](showcase/frontend-2.png)
+
 ### 🔧 Technical Stack
 
 **Backend:**
