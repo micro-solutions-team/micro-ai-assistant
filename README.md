@@ -56,10 +56,10 @@ The Corporate AI Assistant is a production-ready document intelligence platform 
 ## Frontend Screenshots
 
 ### Dashboard
-![Dashboard](showcase/frontend-1.png)
+![Frontend Main UI](showcase/2.jpg)
 
 ### Upload Page
-![Upload Page](showcase/frontend-2.png)
+![Interaction with LLM after Uploading a PDF file](showcase/1.jpg)
 
 ### 🔧 Technical Stack
 
